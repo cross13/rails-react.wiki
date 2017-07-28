@@ -7,9 +7,9 @@ FE - UI exercises:
 1. Create a list of person with mocked data on the controller.
 1. Create a React Component for that list and send it the people data.
 1. The component Should like the following example 
-1.   a - MeetTheTeam - Component
-1.     1 - PeopleListComponent
-1.     1 - PeopleComponent
-1. 6 - Use Sass to set the styles for the new components
+1.   MeetTheTeam - Component
+1.   PeopleListComponent
+1.   PeopleComponent
+1. Use Sass to set the styles for the new components
 
 BE - Rails/Ruby exercises:
